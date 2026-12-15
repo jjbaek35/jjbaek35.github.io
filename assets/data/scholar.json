@@ -1,0 +1,82 @@
+{
+  "author_id": "56y8y6QAAAAJ",
+  "source": "Google Scholar via SerpApi",
+  "updated_at": "2026-12-15T22:09:56.239606+00:00",
+  "metrics": {
+    "citations": {
+      "all": 255
+    },
+    "h_index": {
+      "all": 7
+    },
+    "i10_index": {
+      "all": 7
+    }
+  },
+  "graph": [
+    {
+      "year": 2011,
+      "citations": 2
+    },
+    {
+      "year": 2012,
+      "citations": 3
+    },
+    {
+      "year": 2013,
+      "citations": 8
+    },
+    {
+      "year": 2014,
+      "citations": 6
+    },
+    {
+      "year": 2015,
+      "citations": 6
+    },
+    {
+      "year": 2016,
+      "citations": 4
+    },
+    {
+      "year": 2017,
+      "citations": 5
+    },
+    {
+      "year": 2018,
+      "citations": 8
+    },
+    {
+      "year": 2019,
+      "citations": 6
+    },
+    {
+      "year": 2020,
+      "citations": 10
+    },
+    {
+      "year": 2021,
+      "citations": 11
+    },
+    {
+      "year": 2022,
+      "citations": 28
+    },
+    {
+      "year": 2023,
+      "citations": 17
+    },
+    {
+      "year": 2024,
+      "citations": 27
+    },
+    {
+      "year": 2025,
+      "citations": 35
+    },
+    {
+      "year": 2026,
+      "citations": 74
+    }
+  ]
+}
