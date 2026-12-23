@@ -1,12 +1,12 @@
 {
   "author_id": "56y8y6QAAAAJ",
   "source": "Google Scholar via SerpApi",
-  "updated_at": "2026-12-22T20:51:00.316500+00:00",
+  "updated_at": "2026-12-23T20:40:01.565599+00:00",
   "metrics": {
     "citations": {
-      "all": 258,
+      "all": 259,
       "since_year": 2021,
-      "recent": 199
+      "recent": 200
     },
     "h_index": {
       "all": 7,
@@ -82,7 +82,7 @@
     },
     {
       "year": 2026,
-      "citations": 77
+      "citations": 78
     }
   ]
 }
