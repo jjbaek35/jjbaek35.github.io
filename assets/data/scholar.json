@@ -1,21 +1,21 @@
 {
   "author_id": "56y8y6QAAAAJ",
   "source": "Google Scholar via SerpApi",
-  "updated_at": "2026-12-29T21:50:03.677304+00:00",
+  "updated_at": "2027-01-01T21:41:25.635865+00:00",
   "metrics": {
     "citations": {
-      "all": 262,
-      "since_year": 2021,
-      "recent": 203
+      "all": 264,
+      "since_year": 2022,
+      "recent": 194
     },
     "h_index": {
-      "all": 7,
-      "since_year": 2021,
+      "all": 8,
+      "since_year": 2022,
       "recent": 7
     },
     "i10_index": {
       "all": 7,
-      "since_year": 2021,
+      "since_year": 2022,
       "recent": 5
     }
   },
@@ -78,11 +78,11 @@
     },
     {
       "year": 2025,
-      "citations": 35
+      "citations": 34
     },
     {
       "year": 2026,
-      "citations": 80
+      "citations": 82
     }
   ]
 }
